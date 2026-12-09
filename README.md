@@ -28,6 +28,17 @@ Las imágenes originales están en [`public/readme`](public/readme/).
 
 ## Tecnologías
 
+![PHP](https://img.shields.io/badge/PHP-8.1%2B-777BB4?logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-10-FF2D20?logo=laravel&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-Database-4479A1?logo=mysql&logoColor=white)
+![Blade](https://img.shields.io/badge/Laravel-Blade-FF2D20?logo=laravel&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-Markup-E34F26?logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-Styles-1572B6?logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-ES6%2B-F7DF1E?logo=javascript&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-Tooling-5FA04E?logo=nodedotjs&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-5-646CFF?logo=vite&logoColor=white)
+![Composer](https://img.shields.io/badge/Composer-Dependencies-885630?logo=composer&logoColor=white)
+
 - **PHP 8.1 o superior** y **Laravel 10** para la aplicación y las rutas web.
 - **MySQL** como base de datos configurada en `.env.example`; Laravel permite configurar otro motor compatible.
 - **Blade** para las vistas del servidor y **Eloquent ORM** para el acceso a datos.
