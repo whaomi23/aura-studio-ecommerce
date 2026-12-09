@@ -1,0 +1,116 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f4f4f9;
+    margin: 0;
+}
+
+.container {
+    display: flex;
+    justify-content: center; /* Centra el contenedor en el medio de la pantalla */
+    align-items: center; /* Centra verticalmente */
+    min-height: 100vh; /* Cambiado de height a min-height */
+    padding: 20px;
+}
+
+.card-container {
+    display: flex;
+    justify-content: space-between; /* Espacio entre las tarjetas */
+    gap: 20px; /* Espacio entre tarjetas */
+    max-width: 1000px; /* Ancho máximo del contenedor */
+    width: 100%; /* Ancho completo */
+    background-color: #fff; /* Fondo blanco para el contenedor */
+    padding: 20px; /* Espaciado interno del contenedor */
+    border-radius: 10px; /* Bordes redondeados del contenedor */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* Sombra para dar profundidad */
+}
+
+.header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #7b2ff7; /* Línea de separación */
+    padding-bottom: 10px; /* Espaciado inferior */
+    width: 100%; /* Ancho completo para el encabezado */
+}
+
+.header h1 {
+    color: #2a2d3e; /* Color del texto */
+    font-weight: 600;
+}
+
+.card {
+    background-color: #ffffff;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    padding: 20px;
+    width: calc(48% - 10px); /* Dos tarjetas en una fila, 48% del ancho */
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.form-group {
+    margin-bottom: 20px; /* Espaciado inferior para grupos de formulario */
+    text-align: left; /* Alinear etiquetas a la izquierda */
+}
+
+.form-group label {
+    display: block; /* Etiquetas en bloque */
+    color: #7b2ff7; /* Color de las etiquetas */
+    margin-bottom: 5px; /* Espaciado inferior de las etiquetas */
+}
+
+.form-control {
+    width: 100%;
+    padding: 10px; /* Espaciado interno */
+    border: 1px solid #ddd; /* Borde gris claro */
+    border-radius: 5px; /* Bordes redondeados */
+    font-size: 16px; /* Tamaño de fuente */
+    color: #2a2d3e; /* Color del texto */
+}
+
+.form-control:focus {
+    border-color: #7b2ff7; /* Color del borde al enfocarse */
+    outline: none; /* Sin contorno al enfocar */
+}
+
+.btn {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    color: #fff;
+    background-color: #7b2ff7; /* Color de fondo */
+    text-decoration: none;
+    font-weight: 600;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.3s;
+}
+
+.btn:hover {
+    background-color: #f107a3; /* Color de fondo al pasar el ratón */
+}
+
+.alert-success {
+    background-color: #7bed9f;
+    color: #2f3542;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    text-align: center;
+}
+
+img {
+    margin-top: 10px; /* Espaciado superior para la imagen */
+    border-radius: 5px; /* Bordes redondeados para la imagen */
+    max-width: 100%; /* Ancho máximo para adaptarse a la tarjeta */
+    height: auto; /* Altura automática para mantener la proporción */
+}
+
+.image-card {
+    display: flex;
+    flex-direction: column; /* Coloca la imagen arriba del texto */
+    align-items: center; /* Centra el contenido horizontalmente */
+}

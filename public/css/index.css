@@ -1,0 +1,148 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f4f4f9;
+    margin: 0;
+}
+
+.container {
+    display: flex;
+    min-height: 100vh; /* Cambiado de height a min-height */
+    padding: 20px;
+}
+
+.dashboard-content {
+    flex-grow: 1;
+    padding: 20px;
+    display: flex;
+    flex-direction: column; /* Permitir que los elementos se apilen verticalmente */
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.header h1 {
+    color: #444;
+    font-weight: 600;
+}
+
+.table-section {
+    background-color: #fff;
+    padding: 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    margin-bottom: 30px;
+    max-height: 400px; /* Altura máxima para habilitar el scroll */
+    overflow-y: auto; /* Habilita el scroll vertical */
+}
+
+.futuristic-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+.futuristic-table th, .futuristic-table td {
+    padding: 15px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+.futuristic-table th {
+    background-color: #2a2d3e;
+    color: white;
+}
+
+.futuristic-table td img.table-image {
+    max-width: 100px;
+    border-radius: 8px;
+}
+
+.actions {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-direction: column;
+}
+
+.cards {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: #fff;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    padding: 20px;
+    width: calc(22.333% - 20px); /* Tres tarjetas en una fila */
+    text-align: center;
+    transition: transform 0.3s;
+    min-width: 200px; /* Ancho mínimo para mantener la consistencia */
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    color: #444;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.card p {
+    font-size: 24px;
+    color: #2a2d3e;
+    font-weight: 600;
+}
+
+.btn {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    color: #fff;
+    background-color: #7b2ff7;
+    text-decoration: none;
+    font-weight: 600;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.3s;
+}
+
+.btn:hover {
+    background-color: #f107a3;
+}
+
+.btn i {
+    margin-right: 5px;
+}
+
+.btn.round-btn {
+    width: 20px; /* Ajustado para hacer el botón un poco más grande */
+    height: 30px; /* Ajustado para hacer el botón un poco más grande */
+    border-radius: 50%; /* Hacerlo redondo */
+    flex-direction: column;
+    background-color: #7b2ff7; /* Color de fondo */
+    color: #fff; /* Color del icono */
+    border: none; /* Sin borde */
+}
+
+.btn.round-btn:hover {
+    background-color: #f107a3; /* Color de fondo al pasar el ratón */
+}
+
+.alert-success {
+    background-color: #7bed9f;
+    color: #2f3542;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    text-align: center;
+}
